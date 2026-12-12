@@ -1,6 +1,6 @@
 # SavvyCAN
 Qt based cross platform canbus tool
-(C) 2015-2021 EVTV and Collin Kidder
+(C) 2015-2021 EVTV and Collin Kidder 
 
 A Qt5 based cross platform tool which can be used to load, save, and capture canbus frames.
 This tool is designed to help with visualization, reverse engineering, debugging, and
